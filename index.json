@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T12:56:58.775Z",
+  "generatedAt": "2026-11-29T22:28:16.153Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -695,7 +695,7 @@
       "manifest": {
         "name": "BandClass 同步器插件",
         "icon": "icon.png",
-        "version": "1.1.13",
+        "version": "1.1.14",
         "description": "与 小米手环/红米手表快应用 BandClass 联动的插件，快速管理课程数据和设置项。课程表编辑前往：https://bandclass.netlify.app/editor/",
         "author": "qyhOH",
         "website": "https://bandclass.netlify.app/",
@@ -1104,8 +1104,8 @@
       "manifest": {
         "name": "腕记同步",
         "icon": "icon.png",
-        "version": "0.2.0",
-        "description": "读取、复制、导出手环上「腕记」的记事，也能把手机上写好的文字发到手环。",
+        "version": "0.3.0",
+        "description": "在手机上看、改、置顶、删除手环上「腕记」的记事，新建发到手环，复制或导出成 Markdown。",
         "author": "Wildchiken",
         "website": "https://github.com/Wildchiken/WristNote-Sync-AstroBox-Plugin",
         "entry": "wristnote_sync.wasm",
