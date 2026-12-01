@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T20:49:19.527Z",
+  "generatedAt": "2026-12-01T14:16:59.753Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -984,7 +984,7 @@
       "manifest": {
         "name": "环间音乐传歌",
         "icon": "icon.png",
-        "version": "0.2.10",
+        "version": "0.2.11",
         "description": "API Level 3 原生传歌插件，自动识别接收应用，支持 MP3 片段、音质、歌词与保存校验。",
         "author": "Leon",
         "website": "https://github.com/leezelyn/melo",
