@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T05:59:46.009Z",
+  "generatedAt": "2026-12-05T16:49:08.060Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -745,7 +745,7 @@
       "manifest": {
         "name": "JSLab Sync",
         "icon": "icon.png",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "description": "通过 AstroBox 管理和同步 JSLab 脚本",
         "author": "ccicc",
         "website": "https://ccicc.icu",
@@ -915,8 +915,8 @@
       "manifest": {
         "name": "ChemClient",
         "icon": "icon.png",
-        "version": "1.7.47",
-        "description": "Chem 客户端，支持模块管理与 NoirMusic、Magic 内容导入",
+        "version": "1.7.48",
+        "description": "Chem 客户端，支持模块管理、NoirMusic 曲库导出与内容导入",
         "author": "Chem contributors",
         "website": "https://github.com/OctopusCat101/ChemClient",
         "entry": "chemclient.wasm",
