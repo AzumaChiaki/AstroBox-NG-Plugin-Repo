@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T02:24:19.273Z",
+  "generatedAt": "2026-12-10T19:14:11.331Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -666,7 +666,7 @@
       "manifest": {
         "name": "环上方舟配置器",
         "icon": "icon.png",
-        "version": "1.1.4",
+        "version": "1.1.5",
         "description": "环上方舟资源包管理",
         "author": "SXM",
         "website": "https://github.com/SXM081115",
