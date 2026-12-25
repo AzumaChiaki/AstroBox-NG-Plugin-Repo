@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T04:39:37.867Z",
+  "generatedAt": "2026-12-25T15:28:11.742Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -621,7 +621,7 @@
       "manifest": {
         "name": "Kovela",
         "icon": "icon.png",
-        "version": "2.1.1",
+        "version": "2.1.2",
         "description": "集成 Kovela 激活 / 排行榜服务",
         "author": "Komorebi",
         "website": "https://kovela.komoridevs.icu",
