@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T11:55:42.876Z",
+  "generatedAt": "2026-12-31T19:31:38.931Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -621,26 +621,30 @@
       "manifest": {
         "name": "Kovela",
         "icon": "icon.png",
-        "version": "2.2.0",
-        "description": "集成 Kovela 激活 / 排行榜服务",
+        "version": "2.3.0",
+        "description": "Kovela 应用激活与游戏排行榜",
         "author": "Komorebi",
         "website": "https://kovela.komoridevs.icu",
         "entry": "kovela_astrobox.wasm",
-        "wasi_version": 3,
-        "api_level": 4,
+        "wasi_version": 2,
+        "api_level": 5,
         "permissions": [
           "network",
           "device",
           "interconnect",
           "thirdpartyapp",
           "register_interconnect_recv",
-          "timer",
           "clipboard.read",
           "clipboard.write",
           "account.profile",
           "os.device-id"
         ],
-        "additional_files": []
+        "additional_files": [
+          "index.html",
+          "astrobox-sdk-LICENSE",
+          "astrobox-wit-LICENSE",
+          "WASI-LICENSE"
+        ]
       }
     },
     {
@@ -914,13 +918,13 @@
       "manifest": {
         "name": "ChemClient",
         "icon": "icon.png",
-        "version": "1.7.53",
-        "description": "Chem 客户端，支持模块管理、NoirMusic 曲库导出与内容导入",
+        "version": "2.0.2",
+        "description": "管理 Chem 模块，安装与更新、导入 Magic 资源包、管理 NoirMusic 音乐和录音。",
         "author": "Chem contributors",
         "website": "https://github.com/OctopusCat101/ChemClient",
         "entry": "chemclient.wasm",
         "wasi_version": 2,
-        "api_level": 4,
+        "api_level": 5,
         "permissions": [
           "request",
           "register_transport_recv",
@@ -929,7 +933,8 @@
           "watchface"
         ],
         "additional_files": [
-          "cloud.json"
+          "cloud.json",
+          "index.html"
         ]
       }
     },
@@ -1175,19 +1180,23 @@
       "manifest": {
         "name": "Chaos Connect",
         "icon": "icon.png",
-        "version": "0.3.3",
-        "description": "通过ChaosConnect私有协议管理设备文件，支持窗口传输、CRC校验及实际速度统计。",
+        "version": "1.1.0",
+        "description": "自动跟随 AstroBox 已连接的手环，管理 Cube、设备设置和插件授权。",
         "author": "IKUN_CXKPRO",
         "website": "",
-        "entry": "astrobox_plugin_chaos_connect.wasm",
-        "wasi_version": 3,
-        "api_level": 4,
+        "entry": "backend/main.py",
+        "wasi_version": 0,
+        "api_level": 5,
         "permissions": [
-          "request",
-          "register_transport_recv",
-          "device"
+          "device",
+          "request"
         ],
-        "additional_files": []
+        "additional_files": [
+          "backend/model.py",
+          "backend/cube.py",
+          "backend/wire.py",
+          "ui/index.html"
+        ]
       }
     },
     {
