@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:53:22.372Z",
+  "generatedAt": "2026-12-31T11:55:42.876Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -666,13 +666,13 @@
       "manifest": {
         "name": "环上方舟配置器",
         "icon": "icon.png",
-        "version": "1.1.5",
-        "description": "环上方舟资源包管理",
+        "version": "1.2.3",
+        "description": "管理环上方舟卡池、干员立绘与档案，支持资源包分享和手环同步。",
         "author": "SXM",
         "website": "https://github.com/SXM081115",
         "entry": "arknightspoor_art_plugin.wasm",
         "wasi_version": 2,
-        "api_level": 3,
+        "api_level": 5,
         "permissions": [
           "network",
           "device",
@@ -682,7 +682,9 @@
           "timer",
           "clipboard.write"
         ],
-        "additional_files": []
+        "additional_files": [
+          "web/index.html"
+        ]
       }
     },
     {
